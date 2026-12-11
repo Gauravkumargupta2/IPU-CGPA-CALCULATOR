@@ -1,0 +1,8 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-crimson-50 text-stone-900 dark:bg-crimson-950 dark:text-stone-100 antialiased; }
+.field { @apply w-full rounded-lg border border-red-200 bg-white px-3 py-2 outline-none transition focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/30 dark:border-red-900 dark:bg-stone-900; }
+.btn { @apply inline-flex items-center gap-2 rounded-lg px-4 py-2 font-medium transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-crimson-600; }
+.btn-ghost { @apply btn border border-red-200 hover:bg-red-100 dark:border-red-900 dark:hover:bg-red-950; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+.rise { animation: rise .45s ease-out; }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none } }
